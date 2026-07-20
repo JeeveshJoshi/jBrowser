@@ -1,0 +1,1 @@
+Use the setup.exe in the Application Folder to install the browser

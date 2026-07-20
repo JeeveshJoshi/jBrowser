@@ -1,0 +1,52 @@
+# ---------------------------------------------
+# .gitignore for a Visual Studio / .NET WinForms project
+# ---------------------------------------------
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ll]og/
+[Ll]ogs/
+*.publish/
+app.publish/
+
+# Visual Studio user/session files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# NuGet packages (restored on build)
+packages/
+*.nupkg
+.nuget/
+
+# Signing keys / secrets — never commit these
+*.pfx
+*.snk
+*.p12
+*.key
+
+# Local SQLite database (generated at runtime)
+*.db
+browser_data.db
+
+# Runtime-generated preference files
+homePage.txt
+
+# Build results / binaries
+*.exe
+*.dll
+*.pdb
+*.cache
+
+# OS cruft
+Thumbs.db
+Desktop.ini
+.DS_Store
